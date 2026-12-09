@@ -418,7 +418,10 @@ section.lista { display: grid; grid-template-columns: 1fr 1.1fr; gap: calc(var(-
 .foot__row .mono { margin: 0; }
 .foot__r { margin-left: auto !important; text-align: right; color: var(--ink); }
 
-/* Outdoor (pag. 55 do brandbook) fechando o rodape, abaixo da faixa verde:
+/* Outdoor (pag. 55 do brandbook) no topo do rodape, acima da faixa em gradiente:
    largura inteira da tela, de ponta a ponta; height:auto mantem a proporcao 16:10, sem corte. */
 .foot__outdoor { margin: 0; }
+/* Sem o simbolo gigante, a faixa vira so a linha do logo: altura definida pelo conteudo
+   (40px em cima e 32px embaixo), em vez dos 420px que o simbolo pedia. */
+.rodape .foot { min-height: 0; padding-top: 40px; }
 .foot__outdoor img { display: block; width: 100%; height: auto; }
