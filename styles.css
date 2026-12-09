@@ -237,37 +237,47 @@ a { color: inherit; }
 .card--new .itens li::before { content: "→"; position: absolute; left: 0; }
 @media (max-width: 760px) { .compara__grid { grid-template-columns: 1fr; } }
 
-/* Galeria com fotos inclinadas (padrao da referencia, -12° a +12°) */
+/* Galeria com fotos inclinadas (padrao da referencia, -12° a +12°).
+   Desktop: titulo em cima, inteiro e legivel; as 4 fotos numa fileira logo abaixo,
+   em grid (nada absoluto), entao nenhuma foto cobre o titulo nem e cortada pela borda.
+   As fotos sobem 4vw por cima do pe do titulo so para manter o efeito de colagem. */
 .galeria {
-  min-height: 860px;
   overflow: hidden;
   padding-top: 40px;
+  padding-bottom: 64px;
   border-top: 1px solid rgba(232,232,232,.12);
+  display: grid;
+  /* 4 colunas: retrato, retrato, paisagem (mais larga), retrato */
+  grid-template-columns: 1fr 1fr 1.7fr 1fr;
+  column-gap: clamp(16px, 3vw, 56px);
+  align-items: start;
 }
 .galeria__title {
+  grid-column: 1 / -1;
   font-size: clamp(72px, 15vw, 250px);
   color: var(--lime);
-  margin: 0;
+  margin: 0 0 clamp(24px, 3vw, 48px);
   position: relative;
   z-index: 0;
 }
-.tilt { position: absolute; margin: 0; z-index: 1; }
-.tilt img { width: 100%; height: 100%; object-fit: cover; }
-.tilt--1 { width: min(40vw, 520px); aspect-ratio: 16/9; right: 6%; top: 70px; transform: rotate(4deg); }
-.tilt--2 { width: min(24vw, 300px); aspect-ratio: 4/5; left: 30%; top: 360px; transform: rotate(-8deg); }
-.tilt--3 { width: min(20vw, 250px); aspect-ratio: 4/5; right: 24%; top: 420px; transform: rotate(11deg); }
-.tilt--4 { width: min(22vw, 280px); aspect-ratio: 4/5; left: 5%; top: 520px; transform: rotate(5deg); }
-.galeria__cap { position: absolute; right: var(--pad-x); bottom: 56px; text-align: right; color: var(--lime-soft); margin: 0; z-index: 2; }
+.tilt { margin: 0; position: relative; z-index: 1; }
+.tilt img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* order: define a sequencia na fileira; margin-top escalona as alturas (efeito colagem) */
+.tilt--4 { order: 1; aspect-ratio: 4/5; transform: rotate(5deg); }
+.tilt--2 { order: 2; aspect-ratio: 4/5; transform: rotate(-6deg); margin-top: 48px; }
+.tilt--1 { order: 3; aspect-ratio: 16/9; transform: rotate(3deg); margin-top: 16px; }
+.tilt--3 { order: 4; aspect-ratio: 4/5; transform: rotate(8deg); margin-top: 64px; }
+.galeria__cap { order: 5; grid-column: 1 / -1; justify-self: end; text-align: right; color: var(--lime-soft); margin: 40px 0 0; z-index: 2; }
 @media (max-width: 760px) {
   .galeria { min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding-bottom: 56px; }
   /* 15vw: "CORRENDO." cabe na largura de um celular de 375px (com a inclinacao do italico) */
   .galeria__title { grid-column: 1 / -1; margin-bottom: 12px; font-size: 15vw; }
-  .tilt { position: static; width: auto; }
+  .tilt { position: static; width: auto; order: 0; margin-top: 0; }
   .tilt--1 { grid-column: 1 / -1; transform: rotate(-2deg); }
   .tilt--2 { transform: rotate(-5deg); }
   .tilt--3 { transform: rotate(6deg); }
   .tilt--4 { display: none; }
-  .galeria__cap { position: static; grid-column: 1 / -1; margin-top: 18px; }
+  .galeria__cap { position: static; grid-column: 1 / -1; justify-self: stretch; margin-top: 18px; }
 }
 
 /* Quando usar — faixa com gradiente assinatura + pattern de listras */
