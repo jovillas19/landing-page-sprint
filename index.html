@@ -31,7 +31,7 @@
   <link href="https://cdn.jsdelivr.net/npm/@fontsource/cascadia-code@5/index.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/@fontsource/cascadia-code@5/700.css" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 
@@ -145,20 +145,16 @@
 
     <!-- ============ GALERIA INCLINADA (cluster) ============ -->
     <section class="band band--dark galeria" aria-label="Sprint em uso">
-      <!-- Bloco com titulo + fotos inclinadas (posicionadas em absoluto no desktop) -->
-      <div class="galeria__cluster">
-        <p class="galeria__title display">BEBE<br>CORRENDO.</p>
-        <figure class="tilt tilt--1"><img src="assets/img/garrafas-asfalto.jpg" alt="Três garrafas Sprint no asfalto" loading="lazy"></figure>
-        <figure class="tilt tilt--2"><img src="assets/img/atleta-bebendo.jpg" alt="Atleta bebendo Sprint na pista" loading="lazy"></figure>
-        <figure class="tilt tilt--3"><img src="assets/img/garrafa-gelo.jpg" alt="Garrafa Sprint no gelo" loading="lazy"></figure>
-        <p class="galeria__cap mono">
-          Pouch flexível com bico dosador.<br>
-          Bebe sem parar. Guarda no bolso.<br>
-          Sem peso extra até o fim.
-        </p>
-      </div>
-      <!-- Outdoor do brandbook (pag. 55): fica embaixo do cluster, centralizado e sem corte -->
-      <figure class="galeria__outdoor"><img src="assets/img/outdoor-sprint.jpg" alt="Outdoor da Sprint num parque: Energy boost. Great taste. Ready to go." loading="lazy"></figure>
+      <p class="galeria__title display">BEBE<br>CORRENDO.</p>
+      <figure class="tilt tilt--1"><img src="assets/img/garrafas-asfalto.jpg" alt="Três garrafas Sprint no asfalto" loading="lazy"></figure>
+      <figure class="tilt tilt--2"><img src="assets/img/atleta-bebendo.jpg" alt="Atleta bebendo Sprint na pista" loading="lazy"></figure>
+      <figure class="tilt tilt--3"><img src="assets/img/garrafa-gelo.jpg" alt="Garrafa Sprint no gelo" loading="lazy"></figure>
+      <figure class="tilt tilt--4"><img src="assets/img/atleta-trilha.jpg" alt="Atleta com garrafas Sprint no colete" loading="lazy"></figure>
+      <p class="galeria__cap mono">
+        Pouch flexível com bico dosador.<br>
+        Bebe sem parar. Guarda no bolso.<br>
+        Sem peso extra até o fim.
+      </p>
     </section>
 
     <!-- ============ QUANDO USAR ============ -->
@@ -277,7 +273,9 @@
   <!-- ============ FOOTER ============ -->
   <footer class="foot">
     <div class="foot__stripes" aria-hidden="true"></div>
-    <svg class="foot__simbolo" viewBox="0 0 311.90 196.20" aria-hidden="true"><use href="#simbolo"/></svg>
+    <!-- Outdoor do brandbook (pag. 55) no lugar do simbolo gigante, que cortava no celular.
+         Fica no fluxo (nao absoluto), centralizado e sempre inteiro. -->
+    <figure class="foot__outdoor"><img src="assets/img/outdoor-sprint.jpg" alt="Outdoor da Sprint num parque: Energy boost. Great taste. Ready to go." loading="lazy"></figure>
     <div class="foot__row">
       <svg class="foot__logo" viewBox="0 0 460.98 89.69" role="img" aria-label="Sprint"><use href="#logo"/></svg>
       <p class="mono">Sprint® starts: Post Easy<br>Made in Brazil. For Brazil.</p>

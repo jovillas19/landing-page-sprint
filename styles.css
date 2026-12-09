@@ -239,13 +239,11 @@ a { color: inherit; }
 
 /* Galeria com fotos inclinadas (padrao da referencia, -12° a +12°) */
 .galeria {
+  min-height: 860px;
   overflow: hidden;
   padding-top: 40px;
   border-top: 1px solid rgba(232,232,232,.12);
 }
-/* Area das fotos inclinadas: as .tilt sao posicionadas em absoluto dentro dela.
-   760px: altura que comporta o titulo + a foto mais baixa (tilt--3, top 420px). */
-.galeria__cluster { position: relative; min-height: 760px; }
 .galeria__title {
   font-size: clamp(72px, 15vw, 250px);
   color: var(--lime);
@@ -258,20 +256,17 @@ a { color: inherit; }
 .tilt--1 { width: min(40vw, 520px); aspect-ratio: 16/9; right: 6%; top: 70px; transform: rotate(4deg); }
 .tilt--2 { width: min(24vw, 300px); aspect-ratio: 4/5; left: 30%; top: 360px; transform: rotate(-8deg); }
 .tilt--3 { width: min(20vw, 250px); aspect-ratio: 4/5; right: 24%; top: 420px; transform: rotate(11deg); }
-.galeria__cap { position: absolute; left: 0; bottom: 24px; color: var(--lime-soft); margin: 0; z-index: 2; }
-/* Outdoor: imagem larga, inteira (sem object-fit), centralizada abaixo do cluster */
-.galeria__outdoor { margin: 48px auto 0; max-width: 1100px; }
-.galeria__outdoor img { display: block; width: 100%; height: auto; }
+.tilt--4 { width: min(22vw, 280px); aspect-ratio: 4/5; left: 5%; top: 520px; transform: rotate(5deg); }
+.galeria__cap { position: absolute; right: var(--pad-x); bottom: 56px; text-align: right; color: var(--lime-soft); margin: 0; z-index: 2; }
 @media (max-width: 760px) {
-  .galeria { padding-bottom: 56px; }
-  .galeria__cluster { min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  .galeria__outdoor { margin-top: 28px; }
+  .galeria { min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding-bottom: 56px; }
   /* 15vw: "CORRENDO." cabe na largura de um celular de 375px (com a inclinacao do italico) */
   .galeria__title { grid-column: 1 / -1; margin-bottom: 12px; font-size: 15vw; }
   .tilt { position: static; width: auto; }
   .tilt--1 { grid-column: 1 / -1; transform: rotate(-2deg); }
   .tilt--2 { transform: rotate(-5deg); }
   .tilt--3 { transform: rotate(6deg); }
+  .tilt--4 { display: none; }
   .galeria__cap { position: static; grid-column: 1 / -1; margin-top: 18px; }
 }
 
@@ -411,12 +406,16 @@ section.lista { display: grid; grid-template-columns: 1fr 1.1fr; gap: calc(var(-
   mask-image: linear-gradient(90deg, transparent 25%, #000 55%, transparent 85%);
   -webkit-mask-image: linear-gradient(90deg, transparent 25%, #000 55%, transparent 85%);
 }
-.foot__simbolo {
-  position: absolute;
-  width: min(60vw, 640px); height: auto;
-  right: -4%; top: 50%; transform: translateY(-50%);
-  fill: var(--paper);
-  opacity: .95;
+/* Outdoor centralizado acima da linha do logo; largura maxima de 1100px para nao estourar em telas grandes */
+.foot__outdoor {
+  position: relative;
+  margin: 0 auto 64px;
+  width: 100%; max-width: 1100px;
+}
+.foot__outdoor img { display: block; width: 100%; height: auto; }
+@media (max-width: 760px) {
+  .foot { padding-top: 56px; min-height: 0; }
+  .foot__outdoor { margin-bottom: 40px; }
 }
 .foot__row { position: relative; display: flex; align-items: flex-end; gap: 32px; flex-wrap: wrap; }
 .foot__logo { width: 150px; height: auto; fill: var(--paper); }
