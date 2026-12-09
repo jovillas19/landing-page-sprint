@@ -1,0 +1,10 @@
+# Configuracao local do Claude / preview do app (nao faz parte do site)
+.claude/
+
+# Capturas de tela de revisao (nao vao para o site)
+preview/
+
+# Lixo de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
