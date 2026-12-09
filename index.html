@@ -31,7 +31,7 @@
   <link href="https://cdn.jsdelivr.net/npm/@fontsource/cascadia-code@5/index.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/@fontsource/cascadia-code@5/700.css" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 
@@ -126,8 +126,8 @@
           <ul class="mono itens">
             <li>Carbo gel ou bebida de carboidrato</li>
             <li>+ uma bebida de eletrólitos separada</li>
-            <li>Pesa no estômago no km 15</li>
-            <li>Garrafa rígida chacoalhando no bolso</li>
+            <li>Pesa no estômago</li>
+            <li>Garrafa rígida impossibilita o consumo em movimento</li>
           </ul>
         </article>
         <article class="card card--new">
@@ -136,8 +136,8 @@
           <ul class="mono itens">
             <li>Energia + hidratação na mesma fórmula</li>
             <li>Não pesa, não dá desconforto, não atrapalha a corrida</li>
-            <li>Gosto bom de verdade: Cold Lime</li>
-            <li>Garrafa que amassa e vai no bolso</li>
+            <li>Gosto bom de verdade: tangerina e pitaya com limão</li>
+            <li>Pouch flexível que cabe no bolso</li>
           </ul>
         </article>
       </div>
@@ -145,28 +145,32 @@
 
     <!-- ============ GALERIA INCLINADA (cluster) ============ -->
     <section class="band band--dark galeria" aria-label="Sprint em uso">
-      <p class="galeria__title display">BEBE<br>CORRENDO.</p>
-      <figure class="tilt tilt--1"><img src="assets/img/garrafas-asfalto.jpg" alt="Três garrafas Sprint no asfalto" loading="lazy"></figure>
-      <figure class="tilt tilt--2"><img src="assets/img/atleta-bebendo.jpg" alt="Atleta bebendo Sprint na pista" loading="lazy"></figure>
-      <figure class="tilt tilt--3"><img src="assets/img/garrafa-gelo.jpg" alt="Garrafa Sprint no gelo" loading="lazy"></figure>
-      <figure class="tilt tilt--4"><img src="assets/img/atleta-trilha.jpg" alt="Atleta com garrafas Sprint no colete" loading="lazy"></figure>
-      <p class="galeria__cap mono">
-        Garrafa maleável com bico dosador.<br>
-        Bebe sem parar. Guarda no bolso.<br>
-        Sem peso extra até o fim.
-      </p>
+      <!-- Bloco com titulo + fotos inclinadas (posicionadas em absoluto no desktop) -->
+      <div class="galeria__cluster">
+        <p class="galeria__title display">BEBE<br>CORRENDO.</p>
+        <figure class="tilt tilt--1"><img src="assets/img/garrafas-asfalto.jpg" alt="Três garrafas Sprint no asfalto" loading="lazy"></figure>
+        <figure class="tilt tilt--2"><img src="assets/img/atleta-bebendo.jpg" alt="Atleta bebendo Sprint na pista" loading="lazy"></figure>
+        <figure class="tilt tilt--3"><img src="assets/img/garrafa-gelo.jpg" alt="Garrafa Sprint no gelo" loading="lazy"></figure>
+        <p class="galeria__cap mono">
+          Pouch flexível com bico dosador.<br>
+          Bebe sem parar. Guarda no bolso.<br>
+          Sem peso extra até o fim.
+        </p>
+      </div>
+      <!-- Outdoor do brandbook (pag. 55): fica embaixo do cluster, centralizado e sem corte -->
+      <figure class="galeria__outdoor"><img src="assets/img/outdoor-sprint.jpg" alt="Outdoor da Sprint num parque: Energy boost. Great taste. Ready to go." loading="lazy"></figure>
     </section>
 
     <!-- ============ QUANDO USAR ============ -->
     <section class="band band--grad quando">
       <div class="quando__head">
-        <p class="mono label">Quando</p>
+        <p class="mono label">Melhor hora para Sprint</p>
         <h2 class="heading">Tem treino em que água basta.<br>Quando não basta, Post Easy.</h2>
       </div>
       <ol class="momentos">
-        <li><span class="mono">Pré</span><p>No dia ou na noite antes do treino ou da prova.</p></li>
+        <li><span class="mono">Pré</span><p>30 min antes do treino ou da prova.</p></li>
         <li><span class="mono">Intra</span><p>Treino de 60 min+. Energia e hidratação ao mesmo tempo.</p></li>
-        <li><span class="mono">Pós</span><p>Primeiros 30 min. Recovery agora ou não é recovery.</p></li>
+        <li><span class="mono">Pós</span><p>Recovery.</p></li>
       </ol>
     </section>
 
