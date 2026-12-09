@@ -424,4 +424,12 @@ section.lista { display: grid; grid-template-columns: 1fr 1.1fr; gap: calc(var(-
 /* Sem o simbolo gigante, a faixa vira so a linha do logo: altura definida pelo conteudo
    (40px em cima e 32px embaixo), em vez dos 420px que o simbolo pedia. */
 .rodape .foot { min-height: 0; padding-top: 40px; }
+/* Celular: faixa compacta. Logo menor, textos menores e menos respiro,
+   para a faixa ocupar ~110px em vez de ~190px numa tela de 375px. */
+@media (max-width: 760px) {
+  .rodape .foot { padding: 22px var(--pad-x) 20px; }
+  .rodape .foot__row { gap: 12px 16px; }
+  .rodape .foot__logo { width: 96px; }
+  .rodape .foot__row .mono { font-size: 10px; line-height: 1.5; }
+}
 .foot__outdoor img { display: block; width: 100%; height: auto; }
