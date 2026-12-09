@@ -419,7 +419,8 @@ section.lista { display: grid; grid-template-columns: 1fr 1.1fr; gap: calc(var(-
 .foot__r { margin-left: auto !important; text-align: right; color: var(--ink); }
 
 /* Outdoor (pag. 55 do brandbook) no topo do rodape, acima da faixa em gradiente:
-   largura inteira da tela, de ponta a ponta; height:auto mantem a proporcao 16:10, sem corte. */
+   largura inteira da tela, de ponta a ponta; height:auto mantem a proporcao da foto (~1,9:1), sem corte.
+   NOTA: a foto teve a perspectiva corrigida (painel e grade retos), por isso nao e o original do brandbook. */
 .foot__outdoor { margin: 0; }
 /* Sem o simbolo gigante, a faixa vira so a linha do logo: altura definida pelo conteudo
    (40px em cima e 32px embaixo), em vez dos 420px que o simbolo pedia. */
@@ -432,8 +433,5 @@ section.lista { display: grid; grid-template-columns: 1fr 1.1fr; gap: calc(var(-
   .rodape .foot__row { gap: 10px; flex-wrap: nowrap; align-items: center; }
   .rodape .foot__logo { width: 72px; flex: none; }
   .rodape .foot__row .mono { font-size: 9px; line-height: 1.45; white-space: nowrap; }
-  /* Outdoor recortado em 2:1 no celular: corta um pouco do ceu e da agua,
-     mantendo o painel inteiro (object-position puxa para a faixa do painel). */
-  .foot__outdoor img { aspect-ratio: 2 / 1; object-fit: cover; object-position: center 58%; }
 }
 .foot__outdoor img { display: block; width: 100%; height: auto; }
