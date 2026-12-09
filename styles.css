@@ -406,20 +406,19 @@ section.lista { display: grid; grid-template-columns: 1fr 1.1fr; gap: calc(var(-
   mask-image: linear-gradient(90deg, transparent 25%, #000 55%, transparent 85%);
   -webkit-mask-image: linear-gradient(90deg, transparent 25%, #000 55%, transparent 85%);
 }
-/* Outdoor no fim da pagina, de ponta a ponta: as margens negativas anulam o padding
-   lateral (--pad-x) e o inferior (32px) do .foot, entao a foto encosta nas bordas da tela.
-   height:auto mantem a proporcao 16:10 da imagem, sem corte em nenhuma largura. */
-.foot { min-height: 0; padding-top: 72px; }
-.foot__outdoor {
-  position: relative;
-  margin: 40px calc(-1 * var(--pad-x)) -32px;
-}
-.foot__outdoor img { display: block; width: 100%; height: auto; }
-@media (max-width: 760px) {
-  .foot { padding-top: 48px; }
-  .foot__outdoor { margin-top: 32px; }
+.foot__simbolo {
+  position: absolute;
+  width: min(60vw, 640px); height: auto;
+  right: -4%; top: 50%; transform: translateY(-50%);
+  fill: var(--paper);
+  opacity: .95;
 }
 .foot__row { position: relative; display: flex; align-items: flex-end; gap: 32px; flex-wrap: wrap; }
 .foot__logo { width: 150px; height: auto; fill: var(--paper); }
 .foot__row .mono { margin: 0; }
 .foot__r { margin-left: auto !important; text-align: right; color: var(--ink); }
+
+/* Outdoor (pag. 55 do brandbook) fechando o rodape, abaixo da faixa verde:
+   largura inteira da tela, de ponta a ponta; height:auto mantem a proporcao 16:10, sem corte. */
+.foot__outdoor { margin: 0; }
+.foot__outdoor img { display: block; width: 100%; height: auto; }
