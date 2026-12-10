@@ -16,3 +16,7 @@ LEIA-ME.md
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Segredos locais criados pela Vercel CLI (token OIDC) - nunca sobem
+.env*
+.vercel/
