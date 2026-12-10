@@ -7,8 +7,9 @@
    ========================================================================== */
 
 /* TT Interphases e a fonte oficial de titulos (paga).
-   NOTA: quando os arquivos chegarem, coloque-os em assets/fonts/ e este
-   @font-face passa a valer; ate la cai na Inter Tight. */
+   TODO: quando os arquivos chegarem, coloque-os em assets/fonts/ e descomente
+   o @font-face abaixo. Fica comentado porque o arquivo ainda nao existe e o
+   navegador gerava um erro 404 em producao; ate la os titulos usam Inter Tight.
 @font-face {
   font-family: "TT Interphases";
   src: url("assets/fonts/TTInterphases-BoldItalic.woff2") format("woff2");
@@ -16,6 +17,7 @@
   font-style: italic;
   font-display: swap;
 }
+*/
 
 :root {
   /* Paleta oficial (brandbook pag. 44) */

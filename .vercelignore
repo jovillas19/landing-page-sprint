@@ -1,0 +1,18 @@
+# Arquivos que NAO sobem no deploy da Vercel (so o site estatico vai para o ar)
+
+# Configuracao local do Claude / preview do app
+.claude/
+
+# Capturas de tela de revisao
+preview/
+
+# Codigo do Google Apps Script: roda no Google, nao no site
+apps-script/
+
+# Documentacao interna
+LEIA-ME.md
+
+# Lixo de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
