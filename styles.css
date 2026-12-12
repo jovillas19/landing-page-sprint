@@ -267,7 +267,7 @@ a { color: inherit; }
 /* order: define a sequencia na fileira; margin-top escalona as alturas (efeito colagem) */
 .tilt--4 { order: 1; aspect-ratio: 4/5; transform: rotate(5deg); }
 .tilt--2 { order: 2; aspect-ratio: 4/5; transform: rotate(-6deg); margin-top: 48px; }
-.tilt--1 { order: 3; aspect-ratio: 16/9; transform: rotate(3deg); margin-top: 16px; }
+.tilt--1 { order: 3; aspect-ratio: 4/3; transform: rotate(3deg); margin-top: 16px; }  /* 4:3 = proporcao da foto das garrafas: nada das garrafas e cortado */
 .tilt--3 { order: 4; aspect-ratio: 4/5; transform: rotate(8deg); margin-top: 64px; }
 .galeria__cap { order: 5; grid-column: 1 / -1; justify-self: end; text-align: right; color: var(--lime-soft); margin: 40px 0 0; z-index: 2; }
 @media (max-width: 760px) {
