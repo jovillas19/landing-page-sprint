@@ -151,7 +151,25 @@ a { color: inherit; }
 .nav__status { margin-left: auto; color: var(--paper); display: flex; align-items: center; gap: 8px; }
 .dot { width: 7px; height: 7px; background: var(--lime); display: inline-block; animation: pisca 1.6s infinite; }
 @keyframes pisca { 50% { opacity: .2; } }
-@media (max-width: 640px) { .nav__status { display: none; } .nav .btn { margin-left: auto; } }
+/* Icone do Instagram: quadrado contornado na mesma altura do botao ghost (sem raio, padrao da marca) */
+.nav__insta {
+  display: grid; place-items: center;
+  width: 43px; height: 43px; flex: none; /* 43px = altura do .btn ao lado */
+  border: 1px solid var(--lime); color: var(--lime);
+  transition: background .2s, color .2s;
+}
+.nav__insta svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.nav__insta svg .pt { fill: currentColor; stroke: none; }
+.nav__insta:hover, .nav__insta:focus-visible { background: var(--lime); color: var(--ink); }
+/* Celular: sem o status, o Instagram vira o primeiro item da direita */
+@media (max-width: 640px) {
+  .nav { gap: 10px; }
+  .nav__status { display: none; }
+  .nav__logo { width: 96px; }
+  .nav__insta { margin-left: auto; width: 40px; height: 40px; }
+  /* Botao numa linha so: em 375px logo + Instagram + botao precisam caber lado a lado */
+  .nav .btn { white-space: nowrap; padding: 12px 14px; height: 40px; }
+}
 
 /* ---------- Hero ---------- */
 .hero {
